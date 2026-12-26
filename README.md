@@ -30,7 +30,7 @@ Low: read the AI review. Medium: also try the preview. High: also read the whole
 4. Settings > Secrets and variables > Actions: add `ANTHROPIC_API_KEY`, or `AI_API_KEY` with the variables `AI_BASE_URL` and `MODEL` (see `scripts/ask-model.sh`).
 5. Make a branch, change something, open a pull request.
 6. Settings > Rules: protect `main`, require a pull request and the status checks `checks` and `secrets`.
-7. Add the live URL here and on your CV: `https://...`
+7. Add the live URL here and on your CV: `https://portfolio-assingment-bice.vercel.app/`
 
 ## Limits
 A pull request can edit the script and prompts that judge it, so read any change to them yourself.
