@@ -1,0 +1,8 @@
+:root { color-scheme: light dark; --accent: light-dark(#1f4ed8, #8ab4ff); }
+body { font: 1.05rem/1.6 system-ui, sans-serif; max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem; }
+a { color: var(--accent); }
+nav a { margin-right: 1rem; }
+h2 { margin-top: 2.5rem; }
+article { border-left: 3px solid var(--accent); padding-left: 1rem; margin-bottom: 1.5rem; }
+article h3 { margin-bottom: 0.25rem; }
+article p { margin-top: 0; }

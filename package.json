@@ -1,0 +1,13 @@
+{
+  "name": "portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "html-validate index.html",
+    "links": "node scripts/check-links.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "html-validate": "^10.17.1"
+  }
+}
